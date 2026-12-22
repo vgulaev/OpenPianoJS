@@ -21,6 +21,11 @@ export class Clef {
       t.style.fontSize = '25px';
       g.append(t);
     }
+    if (-1 == this['clef-octave-change'] && 'F' == this.sign) {
+      let t = SVGBuilder.emmentaler({x: o['x'] + 13, y: o['y'] + 42, text: emm.Number[8]});
+      t.style.fontSize = '25px';
+      g.append(t);
+    }
     return g;
   }
 

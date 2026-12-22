@@ -49,6 +49,10 @@ export const emm = {
     staccatissimo: {
       up: '\u{E13F}',
       down: '\u{E13E}',
+    }, 
+    'strong-accent': {
+      up: '\u{E143}',
+      down: '\u{E144}',
     },
     'detached-legato': '\u{E141}',
   },

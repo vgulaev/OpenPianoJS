@@ -18,6 +18,10 @@ export class Piano {
     if (-1 != [254, 176].indexOf(event.data[0])) {
       return
     }
+    // if (248 == event.data[0]) {
+    //   return
+    // }
+    // console.log({event});
     this.app.stats.pressKey();
     this.dispatchEvent('onMIDIKeyPressed');
     if (144 == event.data[0]) {
@@ -27,5 +31,14 @@ export class Piano {
     } else {
       this.keys.delete(event.data[1]);
     }
+    // if (144 == event.data[0]) {
+    //   if (event.data[2] > 0) {
+    //     this.keys.add(event.data[1]);
+    //     this.mover.checkNoteCorrectness(event.data[1]);
+    //     this.mover.step(this.keys);         
+    //   } else {
+    //     this.keys.delete(event.data[1]);
+    //   }
+    // }
   }
 }

@@ -111,6 +111,8 @@ export class Note {
         symb = emm.Articulation.staccatissimo[this.stem]
       } else if (this.notations.articulations['detached-legato']) {
         symb = emm.Articulation['detached-legato']
+      } else if (this.notations.articulations['strong-accent']) {
+        symb = emm.Articulation['strong-accent'][this.stem]
       } else {
         console.log(this.notations, 'should be fixed')
       }

@@ -8,21 +8,87 @@
     <creator type="composer">Johann Sebastian Bach</creator>
     <rights>Public Domain (PianoXML typeset)</rights>
     <encoding>
-      <software>MuseScore 4.0.1</software>
-      <encoding-date>2023-03-01</encoding-date>
+      <software>MuseScore Studio 4.6.3</software>
+      <encoding-date>2025-12-26</encoding-date>
       <supports element="accidental" type="yes"/>
       <supports element="beam" type="yes"/>
-      <supports element="print" attribute="new-page" type="no"/>
-      <supports element="print" attribute="new-system" type="no"/>
+      <supports element="print" attribute="new-page" type="yes" value="yes"/>
+      <supports element="print" attribute="new-system" type="yes" value="yes"/>
       <supports element="stem" type="yes"/>
       </encoding>
+    <miscellaneous>
+      <miscellaneous-field name="creationDate">2025-12-26</miscellaneous-field>
+      <miscellaneous-field name="platform">Microsoft Windows</miscellaneous-field>
+      </miscellaneous>
     </identification>
+  <defaults>
+    <scaling>
+      <millimeters>6.99911</millimeters>
+      <tenths>40</tenths>
+      </scaling>
+    <page-layout>
+      <page-height>1596.77</page-height>
+      <page-width>1233.87</page-width>
+      <page-margins type="even">
+        <left-margin>85.7252</left-margin>
+        <right-margin>85.7252</right-margin>
+        <top-margin>85.7252</top-margin>
+        <bottom-margin>85.7252</bottom-margin>
+        </page-margins>
+      <page-margins type="odd">
+        <left-margin>85.7252</left-margin>
+        <right-margin>85.7252</right-margin>
+        <top-margin>85.7252</top-margin>
+        <bottom-margin>85.7252</bottom-margin>
+        </page-margins>
+      </page-layout>
+    <appearance>
+      <line-width type="light barline">1.8</line-width>
+      <line-width type="heavy barline">5.5</line-width>
+      <line-width type="beam">5</line-width>
+      <line-width type="bracket">4.5</line-width>
+      <line-width type="dashes">1</line-width>
+      <line-width type="enclosure">1</line-width>
+      <line-width type="ending">1.1</line-width>
+      <line-width type="extend">1</line-width>
+      <line-width type="leger">1.6</line-width>
+      <line-width type="pedal">1.1</line-width>
+      <line-width type="octave shift">1.1</line-width>
+      <line-width type="slur middle">2.1</line-width>
+      <line-width type="slur tip">0.5</line-width>
+      <line-width type="staff">1.1</line-width>
+      <line-width type="stem">1</line-width>
+      <line-width type="tie middle">2.1</line-width>
+      <line-width type="tie tip">0.5</line-width>
+      <line-width type="tuplet bracket">1</line-width>
+      <line-width type="wedge">1.2</line-width>
+      <note-size type="cue">70</note-size>
+      <note-size type="grace">70</note-size>
+      <note-size type="grace-cue">49</note-size>
+      </appearance>
+    <music-font font-family="Leland"/>
+    <word-font font-family="Edwin" font-size="10"/>
+    <lyric-font font-family="Edwin" font-size="10"/>
+    </defaults>
+  <credit page="1">
+    <credit-type>title</credit-type>
+    <credit-words default-x="616.935484" default-y="1511.049022" justify="center" valign="top" font-size="22">Musette in D</credit-words>
+    </credit>
+  <credit page="1">
+    <credit-type>composer</credit-type>
+    <credit-words default-x="1148.145796" default-y="1411.049022" justify="right" valign="bottom">Johann Sebastian Bach</credit-words>
+    </credit>
+  <credit page="1">
+    <credit-type>rights</credit-type>
+    <credit-words default-x="616.935484" default-y="85.725171" justify="center" valign="bottom" font-size="9">Public Domain (PianoXML typeset)</credit-words>
+    </credit>
   <part-list>
     <score-part id="P1">
       <part-name>Piano</part-name>
       <part-abbreviation>Pno.</part-abbreviation>
       <score-instrument id="P1-I1">
         <instrument-name>Piano</instrument-name>
+        <instrument-sound>keyboard.piano</instrument-sound>
         </score-instrument>
       <midi-device id="P1-I1" port="1"></midi-device>
       <midi-instrument id="P1-I1">
@@ -34,7 +100,19 @@
       </score-part>
     </part-list>
   <part id="P1">
-    <measure number="1">
+    <measure number="1" width="237.63">
+      <print>
+        <system-layout>
+          <system-margins>
+            <left-margin>50</left-margin>
+            <right-margin>0</right-margin>
+            </system-margins>
+          <top-system-distance>170</top-system-distance>
+          </system-layout>
+        <staff-layout number="2">
+          <staff-distance>65</staff-distance>
+          </staff-layout>
+        </print>
       <attributes>
         <divisions>4</divisions>
         <key>
@@ -56,14 +134,14 @@
         </attributes>
       <direction placement="below">
         <direction-type>
-          <dynamics>
+          <dynamics default-x="2.31" default-y="-57.06" relative-y="-20">
             <f/>
             </dynamics>
           </direction-type>
         <staff>1</staff>
         <sound dynamics="106.67"/>
         </direction>
-      <note dynamics="88.89">
+      <note default-x="111.19" default-y="10" dynamics="88.89">
         <pitch>
           <step>A</step>
           <octave>5</octave>
@@ -74,7 +152,7 @@
         <stem>down</stem>
         <staff>1</staff>
         </note>
-      <note dynamics="88.89">
+      <note default-x="158.35" default-y="5" dynamics="88.89">
         <pitch>
           <step>G</step>
           <octave>5</octave>
@@ -87,10 +165,10 @@
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
         <notations>
-          <slur type="start" placement="above" number="1"/>
+          <slur type="start" orientation="over" placement="above" bezier-x="15.463486" bezier-y="8.315176" number="1"/>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="174.85" default-y="0" dynamics="88.89">
         <pitch>
           <step>F</step>
           <alter>1</alter>
@@ -104,7 +182,7 @@
         <beam number="1">continue</beam>
         <beam number="2">continue</beam>
         </note>
-      <note dynamics="88.89">
+      <note default-x="191.34" default-y="-5" dynamics="88.89">
         <pitch>
           <step>E</step>
           <octave>5</octave>
@@ -117,7 +195,7 @@
         <beam number="1">continue</beam>
         <beam number="2">continue</beam>
         </note>
-      <note dynamics="88.89">
+      <note default-x="207.83" default-y="-10" dynamics="88.89">
         <pitch>
           <step>D</step>
           <octave>5</octave>
@@ -130,13 +208,13 @@
         <beam number="1">end</beam>
         <beam number="2">end</beam>
         <notations>
-          <slur type="stop" number="1"/>
+          <slur type="stop" number="1" bezier-x="-10.101826" bezier-y="14.360176"/>
           </notations>
         </note>
       <backup>
         <duration>8</duration>
         </backup>
-      <note dynamics="88.89">
+      <note default-x="111.19" default-y="-160" dynamics="88.89">
         <pitch>
           <step>D</step>
           <octave>2</octave>
@@ -149,11 +227,11 @@
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-64.3"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="134.77" default-y="-125" dynamics="88.89">
         <pitch>
           <step>D</step>
           <octave>3</octave>
@@ -166,11 +244,11 @@
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-33.44"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="158.35" default-y="-160" dynamics="88.89">
         <pitch>
           <step>D</step>
           <octave>2</octave>
@@ -183,11 +261,11 @@
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-64.3"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="191.34" default-y="-125" dynamics="88.89">
         <pitch>
           <step>D</step>
           <octave>3</octave>
@@ -200,13 +278,13 @@
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-33.44"/>
             </articulations>
           </notations>
         </note>
       </measure>
-    <measure number="2">
-      <note dynamics="88.89">
+    <measure number="2" width="138.94">
+      <note default-x="12.5" default-y="10" dynamics="88.89">
         <pitch>
           <step>A</step>
           <octave>5</octave>
@@ -217,7 +295,7 @@
         <stem>down</stem>
         <staff>1</staff>
         </note>
-      <note dynamics="88.89">
+      <note default-x="59.66" default-y="5" dynamics="88.89">
         <pitch>
           <step>G</step>
           <octave>5</octave>
@@ -230,10 +308,10 @@
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
         <notations>
-          <slur type="start" placement="above" number="1"/>
+          <slur type="start" orientation="over" placement="above" bezier-x="15.463486" bezier-y="8.315176" number="1"/>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="76.16" default-y="0" dynamics="88.89">
         <pitch>
           <step>F</step>
           <alter>1</alter>
@@ -247,7 +325,7 @@
         <beam number="1">continue</beam>
         <beam number="2">continue</beam>
         </note>
-      <note dynamics="88.89">
+      <note default-x="92.65" default-y="-5" dynamics="88.89">
         <pitch>
           <step>E</step>
           <octave>5</octave>
@@ -260,7 +338,7 @@
         <beam number="1">continue</beam>
         <beam number="2">continue</beam>
         </note>
-      <note dynamics="88.89">
+      <note default-x="109.15" default-y="-10" dynamics="88.89">
         <pitch>
           <step>D</step>
           <octave>5</octave>
@@ -273,13 +351,13 @@
         <beam number="1">end</beam>
         <beam number="2">end</beam>
         <notations>
-          <slur type="stop" number="1"/>
+          <slur type="stop" number="1" bezier-x="-10.101826" bezier-y="14.360176"/>
           </notations>
         </note>
       <backup>
         <duration>8</duration>
         </backup>
-      <note dynamics="88.89">
+      <note default-x="12.5" default-y="-160" dynamics="88.89">
         <pitch>
           <step>D</step>
           <octave>2</octave>
@@ -292,11 +370,11 @@
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-64.3"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="36.08" default-y="-125" dynamics="88.89">
         <pitch>
           <step>D</step>
           <octave>3</octave>
@@ -309,11 +387,11 @@
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-33.44"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="59.66" default-y="-160" dynamics="88.89">
         <pitch>
           <step>D</step>
           <octave>2</octave>
@@ -326,11 +404,11 @@
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-64.3"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="92.65" default-y="-125" dynamics="88.89">
         <pitch>
           <step>D</step>
           <octave>3</octave>
@@ -343,13 +421,13 @@
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-33.44"/>
             </articulations>
           </notations>
         </note>
       </measure>
-    <measure number="3">
-      <note dynamics="88.89">
+    <measure number="3" width="122.46">
+      <note default-x="12.5" default-y="-35" dynamics="88.89">
         <pitch>
           <step>F</step>
           <alter>1</alter>
@@ -363,10 +441,13 @@
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
         <notations>
-          <slur type="start" placement="below" number="1"/>
+          <slur type="start" orientation="under" placement="below" bezier-x="8.757324" bezier-y="-8.796738" number="1"/>
+          <technical>
+            <fingering default-x="6.5" default-y="46.12">3</fingering>
+            </technical>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="29" default-y="-30" dynamics="88.89">
         <pitch>
           <step>G</step>
           <octave>4</octave>
@@ -379,7 +460,7 @@
         <beam number="1">continue</beam>
         <beam number="2">end</beam>
         </note>
-      <note dynamics="88.89">
+      <note default-x="45.5" default-y="-25" dynamics="88.89">
         <pitch>
           <step>A</step>
           <octave>4</octave>
@@ -391,13 +472,13 @@
         <staff>1</staff>
         <beam number="1">end</beam>
         <notations>
-          <slur type="stop" number="1"/>
+          <slur type="stop" number="1" bezier-x="-7.776009" bezier-y="-9.675071"/>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-33.44"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="69.08" default-y="-30" dynamics="88.89">
         <pitch>
           <step>G</step>
           <octave>4</octave>
@@ -410,11 +491,11 @@
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-43.44"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="92.66" default-y="-35" dynamics="88.89">
         <pitch>
           <step>F</step>
           <alter>1</alter>
@@ -428,14 +509,14 @@
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-44.3"/>
             </articulations>
           </notations>
         </note>
       <backup>
         <duration>8</duration>
         </backup>
-      <note dynamics="88.89">
+      <note default-x="12.5" default-y="-115" dynamics="88.89">
         <pitch>
           <step>F</step>
           <alter>1</alter>
@@ -449,10 +530,13 @@
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
         <notations>
-          <slur type="start" placement="above" number="1"/>
+          <slur type="start" orientation="over" placement="above" bezier-x="4.509558" bezier-y="12.370818" number="1"/>
+          <technical>
+            <fingering default-x="6.5" default-y="-43.51">3</fingering>
+            </technical>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="29" default-y="-110" dynamics="88.89">
         <pitch>
           <step>G</step>
           <octave>3</octave>
@@ -465,7 +549,7 @@
         <beam number="1">continue</beam>
         <beam number="2">end</beam>
         </note>
-      <note dynamics="88.89">
+      <note default-x="45.5" default-y="-105" dynamics="88.89">
         <pitch>
           <step>A</step>
           <octave>3</octave>
@@ -477,13 +561,13 @@
         <staff>2</staff>
         <beam number="1">end</beam>
         <notations>
-          <slur type="stop" number="1"/>
+          <slur type="stop" number="1" bezier-x="-12.023776" bezier-y="5.366755"/>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="9.3"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="69.08" default-y="-110" dynamics="88.89">
         <pitch>
           <step>G</step>
           <octave>3</octave>
@@ -496,11 +580,11 @@
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="4.3"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="92.66" default-y="-115" dynamics="88.89">
         <pitch>
           <step>F</step>
           <alter>1</alter>
@@ -514,13 +598,13 @@
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="3.44"/>
             </articulations>
           </notations>
         </note>
       </measure>
-    <measure number="4">
-      <note dynamics="88.89">
+    <measure number="4" width="113.05">
+      <note default-x="12.5" default-y="-40" dynamics="88.89">
         <pitch>
           <step>E</step>
           <octave>4</octave>
@@ -533,11 +617,14 @@
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-49.3"/>
             </articulations>
+          <technical>
+            <fingering default-x="6.5" default-y="55.65">2</fingering>
+            </technical>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="36.08" default-y="-25" dynamics="88.89">
         <pitch>
           <step>A</step>
           <octave>4</octave>
@@ -550,11 +637,11 @@
         <beam number="1">continue</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-33.44"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="59.66" default-y="-35" dynamics="88.89">
         <pitch>
           <step>F</step>
           <alter>1</alter>
@@ -568,11 +655,11 @@
         <beam number="1">continue</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-44.3"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="83.25" default-y="-45" dynamics="88.89">
         <pitch>
           <step>D</step>
           <octave>4</octave>
@@ -585,14 +672,14 @@
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-54.3"/>
             </articulations>
           </notations>
         </note>
       <backup>
         <duration>8</duration>
         </backup>
-      <note dynamics="88.89">
+      <note default-x="12.5" default-y="-120" dynamics="88.89">
         <pitch>
           <step>E</step>
           <octave>3</octave>
@@ -605,11 +692,14 @@
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-6.56"/>
             </articulations>
+          <technical>
+            <fingering default-x="6.5" default-y="-43.36">4</fingering>
+            </technical>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="36.08" default-y="-105" dynamics="88.89">
         <pitch>
           <step>A</step>
           <octave>3</octave>
@@ -622,11 +712,11 @@
         <beam number="1">continue</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="9.3"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="59.66" default-y="-115" dynamics="88.89">
         <pitch>
           <step>F</step>
           <alter>1</alter>
@@ -640,11 +730,11 @@
         <beam number="1">continue</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="3.44"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="83.25" default-y="-125" dynamics="88.89">
         <pitch>
           <step>D</step>
           <octave>3</octave>
@@ -657,13 +747,13 @@
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-6.56"/>
             </articulations>
           </notations>
         </note>
       </measure>
-    <measure number="5">
-      <note dynamics="88.89">
+    <measure number="5" width="138.94">
+      <note default-x="12.5" default-y="10" dynamics="88.89">
         <pitch>
           <step>A</step>
           <octave>5</octave>
@@ -674,7 +764,7 @@
         <stem>down</stem>
         <staff>1</staff>
         </note>
-      <note dynamics="88.89">
+      <note default-x="59.66" default-y="5" dynamics="88.89">
         <pitch>
           <step>G</step>
           <octave>5</octave>
@@ -687,10 +777,10 @@
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
         <notations>
-          <slur type="start" placement="above" number="1"/>
+          <slur type="start" orientation="over" placement="above" bezier-x="15.463486" bezier-y="8.315176" number="1"/>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="76.16" default-y="0" dynamics="88.89">
         <pitch>
           <step>F</step>
           <alter>1</alter>
@@ -704,7 +794,7 @@
         <beam number="1">continue</beam>
         <beam number="2">continue</beam>
         </note>
-      <note dynamics="88.89">
+      <note default-x="92.65" default-y="-5" dynamics="88.89">
         <pitch>
           <step>E</step>
           <octave>5</octave>
@@ -717,7 +807,7 @@
         <beam number="1">continue</beam>
         <beam number="2">continue</beam>
         </note>
-      <note dynamics="88.89">
+      <note default-x="109.15" default-y="-10" dynamics="88.89">
         <pitch>
           <step>D</step>
           <octave>5</octave>
@@ -730,13 +820,13 @@
         <beam number="1">end</beam>
         <beam number="2">end</beam>
         <notations>
-          <slur type="stop" number="1"/>
+          <slur type="stop" number="1" bezier-x="-10.101826" bezier-y="14.360176"/>
           </notations>
         </note>
       <backup>
         <duration>8</duration>
         </backup>
-      <note dynamics="88.89">
+      <note default-x="12.5" default-y="-160" dynamics="88.89">
         <pitch>
           <step>D</step>
           <octave>2</octave>
@@ -749,11 +839,11 @@
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-64.3"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="36.08" default-y="-125" dynamics="88.89">
         <pitch>
           <step>D</step>
           <octave>3</octave>
@@ -766,11 +856,11 @@
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-33.44"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="59.66" default-y="-160" dynamics="88.89">
         <pitch>
           <step>D</step>
           <octave>2</octave>
@@ -783,11 +873,11 @@
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-64.3"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="92.65" default-y="-125" dynamics="88.89">
         <pitch>
           <step>D</step>
           <octave>3</octave>
@@ -800,13 +890,13 @@
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-33.44"/>
             </articulations>
           </notations>
         </note>
       </measure>
-    <measure number="6">
-      <note dynamics="88.89">
+    <measure number="6" width="138.94">
+      <note default-x="12.5" default-y="10" dynamics="88.89">
         <pitch>
           <step>A</step>
           <octave>5</octave>
@@ -817,7 +907,7 @@
         <stem>down</stem>
         <staff>1</staff>
         </note>
-      <note dynamics="88.89">
+      <note default-x="59.66" default-y="5" dynamics="88.89">
         <pitch>
           <step>G</step>
           <octave>5</octave>
@@ -830,10 +920,10 @@
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
         <notations>
-          <slur type="start" placement="above" number="1"/>
+          <slur type="start" orientation="over" placement="above" bezier-x="15.463486" bezier-y="8.315176" number="1"/>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="76.16" default-y="0" dynamics="88.89">
         <pitch>
           <step>F</step>
           <alter>1</alter>
@@ -847,7 +937,7 @@
         <beam number="1">continue</beam>
         <beam number="2">continue</beam>
         </note>
-      <note dynamics="88.89">
+      <note default-x="92.65" default-y="-5" dynamics="88.89">
         <pitch>
           <step>E</step>
           <octave>5</octave>
@@ -860,7 +950,7 @@
         <beam number="1">continue</beam>
         <beam number="2">continue</beam>
         </note>
-      <note dynamics="88.89">
+      <note default-x="109.15" default-y="-10" dynamics="88.89">
         <pitch>
           <step>D</step>
           <octave>5</octave>
@@ -873,13 +963,13 @@
         <beam number="1">end</beam>
         <beam number="2">end</beam>
         <notations>
-          <slur type="stop" number="1"/>
+          <slur type="stop" number="1" bezier-x="-10.101826" bezier-y="14.360176"/>
           </notations>
         </note>
       <backup>
         <duration>8</duration>
         </backup>
-      <note dynamics="88.89">
+      <note default-x="12.5" default-y="-160" dynamics="88.89">
         <pitch>
           <step>D</step>
           <octave>2</octave>
@@ -892,11 +982,11 @@
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-64.3"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="36.08" default-y="-125" dynamics="88.89">
         <pitch>
           <step>D</step>
           <octave>3</octave>
@@ -909,11 +999,11 @@
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-33.44"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="59.66" default-y="-160" dynamics="88.89">
         <pitch>
           <step>D</step>
           <octave>2</octave>
@@ -926,11 +1016,11 @@
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-64.3"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="92.65" default-y="-125" dynamics="88.89">
         <pitch>
           <step>D</step>
           <octave>3</octave>
@@ -943,13 +1033,13 @@
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-33.44"/>
             </articulations>
           </notations>
         </note>
       </measure>
-    <measure number="7">
-      <note dynamics="88.89">
+    <measure number="7" width="122.46">
+      <note default-x="12.5" default-y="-35" dynamics="88.89">
         <pitch>
           <step>F</step>
           <alter>1</alter>
@@ -963,10 +1053,10 @@
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
         <notations>
-          <slur type="start" placement="below" number="1"/>
+          <slur type="start" orientation="under" placement="below" bezier-x="8.757324" bezier-y="-8.796738" number="1"/>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="29" default-y="-30" dynamics="88.89">
         <pitch>
           <step>G</step>
           <octave>4</octave>
@@ -979,7 +1069,7 @@
         <beam number="1">continue</beam>
         <beam number="2">end</beam>
         </note>
-      <note dynamics="88.89">
+      <note default-x="45.5" default-y="-25" dynamics="88.89">
         <pitch>
           <step>A</step>
           <octave>4</octave>
@@ -991,13 +1081,13 @@
         <staff>1</staff>
         <beam number="1">end</beam>
         <notations>
-          <slur type="stop" number="1"/>
+          <slur type="stop" number="1" bezier-x="-7.776009" bezier-y="-9.675071"/>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-33.44"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="69.08" default-y="-30" dynamics="88.89">
         <pitch>
           <step>G</step>
           <octave>4</octave>
@@ -1010,11 +1100,11 @@
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-43.44"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="92.66" default-y="-35" dynamics="88.89">
         <pitch>
           <step>F</step>
           <alter>1</alter>
@@ -1028,14 +1118,14 @@
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-44.3"/>
             </articulations>
           </notations>
         </note>
       <backup>
         <duration>8</duration>
         </backup>
-      <note dynamics="88.89">
+      <note default-x="12.5" default-y="-115" dynamics="88.89">
         <pitch>
           <step>F</step>
           <alter>1</alter>
@@ -1049,10 +1139,10 @@
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
         <notations>
-          <slur type="start" placement="above" number="1"/>
+          <slur type="start" orientation="over" placement="above" bezier-x="4.509558" bezier-y="12.370818" number="1"/>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="29" default-y="-110" dynamics="88.89">
         <pitch>
           <step>G</step>
           <octave>3</octave>
@@ -1065,7 +1155,7 @@
         <beam number="1">continue</beam>
         <beam number="2">end</beam>
         </note>
-      <note dynamics="88.89">
+      <note default-x="45.5" default-y="-105" dynamics="88.89">
         <pitch>
           <step>A</step>
           <octave>3</octave>
@@ -1077,13 +1167,13 @@
         <staff>2</staff>
         <beam number="1">end</beam>
         <notations>
-          <slur type="stop" number="1"/>
+          <slur type="stop" number="1" bezier-x="-12.023776" bezier-y="5.366755"/>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="9.3"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="69.08" default-y="-110" dynamics="88.89">
         <pitch>
           <step>G</step>
           <octave>3</octave>
@@ -1096,11 +1186,11 @@
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="4.3"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="92.66" default-y="-115" dynamics="88.89">
         <pitch>
           <step>F</step>
           <alter>1</alter>
@@ -1114,13 +1204,25 @@
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="3.44"/>
             </articulations>
           </notations>
         </note>
       </measure>
-    <measure number="8">
-      <note dynamics="88.89">
+    <measure number="8" width="206.08">
+      <print new-system="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>0</left-margin>
+            <right-margin>0</right-margin>
+            </system-margins>
+          <system-distance>201.32</system-distance>
+          </system-layout>
+        <staff-layout number="2">
+          <staff-distance>65</staff-distance>
+          </staff-layout>
+        </print>
+      <note default-x="89.07" default-y="-40" dynamics="88.89">
         <pitch>
           <step>E</step>
           <octave>4</octave>
@@ -1133,11 +1235,11 @@
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-49.3"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="118.68" default-y="-25" dynamics="88.89">
         <pitch>
           <step>A</step>
           <octave>4</octave>
@@ -1150,11 +1252,11 @@
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-33.44"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="148.3" default-y="-45" dynamics="88.89">
         <pitch>
           <step>D</step>
           <octave>4</octave>
@@ -1166,14 +1268,14 @@
         <staff>1</staff>
         <notations>
           <articulations>
-            <tenuto/>
+            <tenuto default-x="0.18" default-y="-54.3"/>
             </articulations>
           </notations>
         </note>
       <backup>
         <duration>8</duration>
         </backup>
-      <note dynamics="88.89">
+      <note default-x="89.07" default-y="-120" dynamics="88.89">
         <pitch>
           <step>E</step>
           <octave>3</octave>
@@ -1186,11 +1288,11 @@
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-6.56"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="118.68" default-y="-105" dynamics="88.89">
         <pitch>
           <step>A</step>
           <octave>3</octave>
@@ -1203,11 +1305,11 @@
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="9.3"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="148.3" default-y="-125" dynamics="88.89">
         <pitch>
           <step>D</step>
           <octave>3</octave>
@@ -1219,7 +1321,7 @@
         <staff>2</staff>
         <notations>
           <articulations>
-            <tenuto/>
+            <tenuto default-x="0.18" default-y="-5.92"/>
             </articulations>
           </notations>
         </note>
@@ -1228,21 +1330,21 @@
         <repeat direction="backward"/>
         </barline>
       </measure>
-    <measure number="9">
+    <measure number="9" width="171.36">
       <barline location="left">
         <bar-style>heavy-light</bar-style>
         <repeat direction="forward"/>
         </barline>
       <direction placement="below">
         <direction-type>
-          <dynamics>
+          <dynamics default-x="2.31" default-y="-61.78" relative-y="-20">
             <f/>
             </dynamics>
           </direction-type>
         <staff>1</staff>
         <sound dynamics="106.67"/>
         </direction>
-      <note dynamics="88.89">
+      <note default-x="31.36" default-y="-15" dynamics="88.89">
         <pitch>
           <step>C</step>
           <alter>1</alter>
@@ -1256,10 +1358,13 @@
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
         <notations>
-          <slur type="start" placement="above" number="1"/>
+          <slur type="start" orientation="over" placement="above" bezier-x="7.640818" bezier-y="12.691861" number="1"/>
+          <technical>
+            <fingering default-x="6.5" default-y="25.65">2</fingering>
+            </technical>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="51.1" default-y="-10" dynamics="88.89">
         <pitch>
           <step>D</step>
           <octave>5</octave>
@@ -1272,7 +1377,7 @@
         <beam number="1">continue</beam>
         <beam number="2">end</beam>
         </note>
-      <note dynamics="88.89">
+      <note default-x="70.84" default-y="-5" dynamics="88.89">
         <pitch>
           <step>E</step>
           <octave>5</octave>
@@ -1284,10 +1389,10 @@
         <staff>1</staff>
         <beam number="1">end</beam>
         <notations>
-          <slur type="stop" number="1"/>
+          <slur type="stop" number="1" bezier-x="-12.760755" bezier-y="7.525194"/>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="100.46" default-y="-15" dynamics="88.89">
         <pitch>
           <step>C</step>
           <alter>1</alter>
@@ -1301,10 +1406,10 @@
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
         <notations>
-          <slur type="start" placement="above" number="1"/>
+          <slur type="start" orientation="over" placement="above" bezier-x="7.640818" bezier-y="12.691861" number="1"/>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="120.2" default-y="-10" dynamics="88.89">
         <pitch>
           <step>D</step>
           <octave>5</octave>
@@ -1317,7 +1422,7 @@
         <beam number="1">continue</beam>
         <beam number="2">end</beam>
         </note>
-      <note dynamics="88.89">
+      <note default-x="139.95" default-y="-5" dynamics="88.89">
         <pitch>
           <step>E</step>
           <octave>5</octave>
@@ -1329,13 +1434,13 @@
         <staff>1</staff>
         <beam number="1">end</beam>
         <notations>
-          <slur type="stop" number="1"/>
+          <slur type="stop" number="1" bezier-x="-12.760755" bezier-y="7.525194"/>
           </notations>
         </note>
       <backup>
         <duration>8</duration>
         </backup>
-      <note dynamics="88.89">
+      <note default-x="31.36" default-y="-140" dynamics="88.89">
         <pitch>
           <step>A</step>
           <octave>2</octave>
@@ -1348,11 +1453,11 @@
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-26.56"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="70.84" default-y="-105" dynamics="88.89">
         <pitch>
           <step>A</step>
           <octave>3</octave>
@@ -1365,11 +1470,11 @@
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="9.3"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="100.46" default-y="-140" dynamics="88.89">
         <pitch>
           <step>A</step>
           <octave>2</octave>
@@ -1382,11 +1487,11 @@
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-26.56"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="139.95" default-y="-105" dynamics="88.89">
         <pitch>
           <step>A</step>
           <octave>3</octave>
@@ -1399,13 +1504,13 @@
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="9.3"/>
             </articulations>
           </notations>
         </note>
       </measure>
-    <measure number="10">
-      <note dynamics="88.89">
+    <measure number="10" width="132.76">
+      <note default-x="12.5" default-y="10" dynamics="88.89">
         <pitch>
           <step>A</step>
           <octave>5</octave>
@@ -1417,10 +1522,10 @@
         <staff>1</staff>
         <beam number="1">begin</beam>
         <notations>
-          <slur type="start" placement="above" number="1"/>
+          <slur type="start" orientation="over" placement="above" bezier-x="11.904129" bezier-y="4.522958" number="1"/>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="42.12" default-y="-5" dynamics="88.89">
         <pitch>
           <step>E</step>
           <octave>5</octave>
@@ -1432,10 +1537,10 @@
         <staff>1</staff>
         <beam number="1">end</beam>
         <notations>
-          <slur type="stop" number="1"/>
+          <slur type="stop" number="1" bezier-x="-3.397051" bezier-y="12.272958"/>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="71.73" default-y="-5" dynamics="88.89">
         <pitch>
           <step>E</step>
           <octave>5</octave>
@@ -1447,14 +1552,14 @@
         <staff>1</staff>
         <notations>
           <articulations>
-            <tenuto/>
+            <tenuto default-x="0.18" default-y="4.3"/>
             </articulations>
           </notations>
         </note>
       <backup>
         <duration>8</duration>
         </backup>
-      <note dynamics="88.89">
+      <note default-x="12.5" default-y="-140" dynamics="88.89">
         <pitch>
           <step>A</step>
           <octave>2</octave>
@@ -1467,11 +1572,11 @@
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-26.56"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="42.12" default-y="-105" dynamics="88.89">
         <pitch>
           <step>A</step>
           <octave>3</octave>
@@ -1484,11 +1589,11 @@
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="9.3"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="71.73" default-y="-140" dynamics="88.89">
         <pitch>
           <step>A</step>
           <octave>2</octave>
@@ -1501,11 +1606,11 @@
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-26.56"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="101.35" default-y="-105" dynamics="88.89">
         <pitch>
           <step>A</step>
           <octave>3</octave>
@@ -1518,13 +1623,13 @@
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="9.3"/>
             </articulations>
           </notations>
         </note>
       </measure>
-    <measure number="11">
-      <note dynamics="88.89">
+    <measure number="11" width="132.76">
+      <note default-x="12.5" default-y="10" dynamics="88.89">
         <pitch>
           <step>A</step>
           <octave>5</octave>
@@ -1536,10 +1641,10 @@
         <staff>1</staff>
         <beam number="1">begin</beam>
         <notations>
-          <slur type="start" placement="above" number="1"/>
+          <slur type="start" orientation="over" placement="above" bezier-x="11.904129" bezier-y="4.522958" number="1"/>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="42.12" default-y="-5" dynamics="88.89">
         <pitch>
           <step>E</step>
           <octave>5</octave>
@@ -1551,10 +1656,10 @@
         <staff>1</staff>
         <beam number="1">end</beam>
         <notations>
-          <slur type="stop" number="1"/>
+          <slur type="stop" number="1" bezier-x="-3.397051" bezier-y="12.272958"/>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="71.73" default-y="10" dynamics="88.89">
         <pitch>
           <step>A</step>
           <octave>5</octave>
@@ -1566,10 +1671,10 @@
         <staff>1</staff>
         <beam number="1">begin</beam>
         <notations>
-          <slur type="start" placement="above" number="1"/>
+          <slur type="start" orientation="over" placement="above" bezier-x="11.904129" bezier-y="4.522958" number="1"/>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="101.35" default-y="-5" dynamics="88.89">
         <pitch>
           <step>E</step>
           <octave>5</octave>
@@ -1581,13 +1686,13 @@
         <staff>1</staff>
         <beam number="1">end</beam>
         <notations>
-          <slur type="stop" number="1"/>
+          <slur type="stop" number="1" bezier-x="-3.397051" bezier-y="12.272958"/>
           </notations>
         </note>
       <backup>
         <duration>8</duration>
         </backup>
-      <note dynamics="88.89">
+      <note default-x="12.5" default-y="-140" dynamics="88.89">
         <pitch>
           <step>A</step>
           <octave>2</octave>
@@ -1600,11 +1705,11 @@
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-26.56"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="42.12" default-y="-105" dynamics="88.89">
         <pitch>
           <step>A</step>
           <octave>3</octave>
@@ -1617,11 +1722,11 @@
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="9.3"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="71.73" default-y="-140" dynamics="88.89">
         <pitch>
           <step>A</step>
           <octave>2</octave>
@@ -1634,11 +1739,11 @@
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-26.56"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="101.35" default-y="-105" dynamics="88.89">
         <pitch>
           <step>A</step>
           <octave>3</octave>
@@ -1651,13 +1756,13 @@
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="9.3"/>
             </articulations>
           </notations>
         </note>
       </measure>
-    <measure number="12">
-      <note dynamics="88.89">
+    <measure number="12" width="152.5">
+      <note default-x="12.5" default-y="-10" dynamics="88.89">
         <pitch>
           <step>D</step>
           <octave>5</octave>
@@ -1670,10 +1775,13 @@
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
         <notations>
-          <slur type="start" placement="above" number="1"/>
+          <slur type="start" orientation="over" placement="above" bezier-x="21.923362" bezier-y="12.335527" number="1"/>
+          <technical>
+            <fingering default-x="6.5" default-y="20.85">4</fingering>
+            </technical>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="32.24" default-y="-15" dynamics="88.89">
         <pitch>
           <step>C</step>
           <alter>1</alter>
@@ -1687,7 +1795,7 @@
         <beam number="1">continue</beam>
         <beam number="2">continue</beam>
         </note>
-      <note dynamics="88.89">
+      <note default-x="51.99" default-y="-20" dynamics="88.89">
         <pitch>
           <step>B</step>
           <octave>4</octave>
@@ -1700,7 +1808,7 @@
         <beam number="1">continue</beam>
         <beam number="2">continue</beam>
         </note>
-      <note dynamics="88.89">
+      <note default-x="71.73" default-y="-25" dynamics="88.89">
         <pitch>
           <step>A</step>
           <octave>4</octave>
@@ -1713,7 +1821,7 @@
         <beam number="1">end</beam>
         <beam number="2">end</beam>
         </note>
-      <note dynamics="88.89">
+      <note default-x="91.47" default-y="-20" dynamics="88.89">
         <pitch>
           <step>B</step>
           <octave>4</octave>
@@ -1725,13 +1833,13 @@
         <staff>1</staff>
         <beam number="1">begin</beam>
         <notations>
-          <slur type="stop" number="1"/>
+          <slur type="stop" number="1" bezier-x="-18.879785" bezier-y="16.62386"/>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-33.44"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="121.09" default-y="-40" dynamics="88.89">
         <pitch>
           <step>E</step>
           <octave>4</octave>
@@ -1744,14 +1852,14 @@
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-49.3"/>
             </articulations>
           </notations>
         </note>
       <backup>
         <duration>8</duration>
         </backup>
-      <note dynamics="88.89">
+      <note default-x="12.5" default-y="-140" dynamics="88.89">
         <pitch>
           <step>A</step>
           <octave>2</octave>
@@ -1764,11 +1872,11 @@
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-26.56"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="51.99" default-y="-105" dynamics="88.89">
         <pitch>
           <step>A</step>
           <octave>3</octave>
@@ -1781,11 +1889,11 @@
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="9.3"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="91.47" default-y="-155" dynamics="88.89">
         <pitch>
           <step>E</step>
           <octave>2</octave>
@@ -1798,11 +1906,11 @@
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-59.3"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="121.09" default-y="-120" dynamics="88.89">
         <pitch>
           <step>E</step>
           <octave>3</octave>
@@ -1815,13 +1923,13 @@
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-23.44"/>
             </articulations>
           </notations>
         </note>
       </measure>
-    <measure number="13">
-      <note dynamics="88.89">
+    <measure number="13" width="132.76">
+      <note default-x="12.5" default-y="-5" dynamics="88.89">
         <pitch>
           <step>E</step>
           <octave>5</octave>
@@ -1833,10 +1941,13 @@
         <staff>1</staff>
         <beam number="1">begin</beam>
         <notations>
-          <slur type="start" placement="below" number="1"/>
+          <slur type="start" orientation="under" placement="below" bezier-x="4.703403" bezier-y="-12.660008" number="1"/>
+          <technical>
+            <fingering default-x="6.5" default-y="38.53">5</fingering>
+            </technical>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="42.12" default-y="-10" dynamics="88.89">
         <pitch>
           <step>D</step>
           <alter>1</alter>
@@ -1850,10 +1961,13 @@
         <staff>1</staff>
         <beam number="1">continue</beam>
         <notations>
-          <slur type="stop" number="1"/>
+          <slur type="stop" number="1" bezier-x="-10.597777" bezier-y="-8.371674"/>
+          <technical>
+            <fingering default-x="6.5" default-y="42.51">4</fingering>
+            </technical>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="71.73" default-y="-40" dynamics="88.89">
         <pitch>
           <step>E</step>
           <octave>4</octave>
@@ -1866,11 +1980,11 @@
         <beam number="1">continue</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-49.3"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="101.35" default-y="-10" dynamics="88.89">
         <pitch>
           <step>D</step>
           <octave>5</octave>
@@ -1885,13 +1999,16 @@
         <beam number="1">end</beam>
         <notations>
           <tied type="start"/>
-          <slur type="start" placement="above" number="1"/>
+          <slur type="start" orientation="over" placement="above" bezier-x="18.40921" bezier-y="10.41588" number="1"/>
+          <technical>
+            <fingering default-x="6.5" default-y="40.86">4</fingering>
+            </technical>
           </notations>
         </note>
       <backup>
         <duration>8</duration>
         </backup>
-      <note dynamics="88.89">
+      <note default-x="12.5" default-y="-155" dynamics="88.89">
         <pitch>
           <step>E</step>
           <octave>2</octave>
@@ -1904,11 +2021,11 @@
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-59.3"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="42.12" default-y="-120" dynamics="88.89">
         <pitch>
           <step>E</step>
           <octave>3</octave>
@@ -1921,11 +2038,11 @@
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-23.44"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="71.73" default-y="-155" dynamics="88.89">
         <pitch>
           <step>E</step>
           <octave>2</octave>
@@ -1938,11 +2055,11 @@
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-59.3"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="101.35" default-y="-120" dynamics="88.89">
         <pitch>
           <step>E</step>
           <octave>3</octave>
@@ -1955,13 +2072,13 @@
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-23.44"/>
             </articulations>
           </notations>
         </note>
       </measure>
-    <measure number="14">
-      <note dynamics="88.89">
+    <measure number="14" width="134.2">
+      <note default-x="12.5" default-y="-10" dynamics="88.89">
         <pitch>
           <step>D</step>
           <octave>5</octave>
@@ -1977,7 +2094,7 @@
           <tied type="stop"/>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="42.12" default-y="-15" dynamics="88.89">
         <pitch>
           <step>C</step>
           <alter>1</alter>
@@ -1990,10 +2107,13 @@
         <staff>1</staff>
         <beam number="1">continue</beam>
         <notations>
-          <slur type="stop" number="1"/>
+          <slur type="stop" number="1" bezier-x="-14.416431" bezier-y="15.477599"/>
+          <technical>
+            <fingering default-x="6.5" default-y="26.05">3</fingering>
+            </technical>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="71.73" default-y="10" dynamics="88.89">
         <pitch>
           <step>A</step>
           <octave>5</octave>
@@ -2005,10 +2125,13 @@
         <staff>1</staff>
         <beam number="1">continue</beam>
         <notations>
-          <slur type="start" placement="above" number="1"/>
+          <slur type="start" orientation="over" placement="above" bezier-x="9.47795" bezier-y="7.75444" number="1"/>
+          <technical>
+            <fingering default-x="6.5" default-y="16.24">5</fingering>
+            </technical>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="102.78" default-y="5" dynamics="88.89">
         <pitch>
           <step>G</step>
           <alter>1</alter>
@@ -2022,13 +2145,16 @@
         <staff>1</staff>
         <beam number="1">end</beam>
         <notations>
-          <slur type="stop" number="1"/>
+          <slur type="stop" number="1" bezier-x="-6.56455" bezier-y="10.337774"/>
+          <technical>
+            <fingering default-x="6.5" default-y="16.04">4</fingering>
+            </technical>
           </notations>
         </note>
       <backup>
         <duration>8</duration>
         </backup>
-      <note dynamics="88.89">
+      <note default-x="12.5" default-y="-155" dynamics="88.89">
         <pitch>
           <step>E</step>
           <octave>2</octave>
@@ -2041,11 +2167,11 @@
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-59.3"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="42.12" default-y="-120" dynamics="88.89">
         <pitch>
           <step>E</step>
           <octave>3</octave>
@@ -2058,11 +2184,11 @@
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-23.44"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="71.73" default-y="-155" dynamics="88.89">
         <pitch>
           <step>E</step>
           <octave>2</octave>
@@ -2075,11 +2201,11 @@
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-59.3"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="102.78" default-y="-120" dynamics="88.89">
         <pitch>
           <step>E</step>
           <octave>3</octave>
@@ -2092,13 +2218,25 @@
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-23.44"/>
             </articulations>
           </notations>
         </note>
       </measure>
-    <measure number="15">
-      <note dynamics="88.89">
+    <measure number="15" width="204.5">
+      <print new-system="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>0</left-margin>
+            <right-margin>0</right-margin>
+            </system-margins>
+          <system-distance>201.32</system-distance>
+          </system-layout>
+        <staff-layout number="2">
+          <staff-distance>66.35</staff-distance>
+          </staff-layout>
+        </print>
+      <note default-x="89.07" default-y="-5" dynamics="88.89">
         <pitch>
           <step>E</step>
           <octave>5</octave>
@@ -2110,11 +2248,14 @@
         <staff>1</staff>
         <beam number="1">begin</beam>
         <notations>
-          <slur type="start" placement="below" number="1"/>
-          <slur type="start" placement="below" number="2"/>
+          <slur type="start" orientation="under" placement="below" bezier-x="4.434137" bezier-y="-12.519147" number="1"/>
+          <slur type="start" orientation="under" placement="below" bezier-x="4.434137" bezier-y="-12.519147" number="2"/>
+          <technical>
+            <fingering default-x="6.5" default-y="38.53">5</fingering>
+            </technical>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="117.83" default-y="-10" dynamics="88.89">
         <pitch>
           <step>D</step>
           <alter>1</alter>
@@ -2128,11 +2269,14 @@
         <staff>1</staff>
         <beam number="1">continue</beam>
         <notations>
-          <slur type="stop" number="1"/>
-          <slur type="stop" number="2"/>
+          <slur type="stop" number="1" bezier-x="-10.423259" bezier-y="-8.230813"/>
+          <slur type="stop" number="2" bezier-x="-10.423259" bezier-y="-8.230813"/>
+          <technical>
+            <fingering default-x="6.5" default-y="42.5">4</fingering>
+            </technical>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="146.12" default-y="-40" dynamics="88.89">
         <pitch>
           <step>E</step>
           <octave>4</octave>
@@ -2145,11 +2289,11 @@
         <beam number="1">continue</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-49.3"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="174.41" default-y="-10" dynamics="88.89">
         <pitch>
           <step>D</step>
           <octave>5</octave>
@@ -2164,14 +2308,17 @@
         <beam number="1">end</beam>
         <notations>
           <tied type="start"/>
-          <slur type="start" placement="above" number="1"/>
-          <slur type="start" placement="above" number="2"/>
+          <slur type="start" orientation="over" placement="above" bezier-x="17.766836" bezier-y="10.136584" number="1"/>
+          <slur type="start" orientation="over" placement="above" bezier-x="17.766836" bezier-y="10.136584" number="2"/>
+          <technical>
+            <fingering default-x="6.5" default-y="40.86">4</fingering>
+            </technical>
           </notations>
         </note>
       <backup>
         <duration>8</duration>
         </backup>
-      <note dynamics="88.89">
+      <note default-x="89.07" default-y="-156.35" dynamics="88.89">
         <pitch>
           <step>E</step>
           <octave>2</octave>
@@ -2184,11 +2331,11 @@
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-59.3"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="117.83" default-y="-121.35" dynamics="88.89">
         <pitch>
           <step>E</step>
           <octave>3</octave>
@@ -2201,11 +2348,11 @@
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-23.44"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="146.12" default-y="-156.35" dynamics="88.89">
         <pitch>
           <step>E</step>
           <octave>2</octave>
@@ -2218,11 +2365,11 @@
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-59.3"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="174.41" default-y="-121.35" dynamics="88.89">
         <pitch>
           <step>E</step>
           <octave>3</octave>
@@ -2235,13 +2382,13 @@
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-23.44"/>
             </articulations>
           </notations>
         </note>
       </measure>
-    <measure number="16">
-      <note dynamics="88.89">
+    <measure number="16" width="130.22">
+      <note default-x="12.5" default-y="-10" dynamics="88.89">
         <pitch>
           <step>D</step>
           <octave>5</octave>
@@ -2257,7 +2404,7 @@
           <tied type="stop"/>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="40.79" default-y="-15" dynamics="88.89">
         <pitch>
           <step>C</step>
           <alter>1</alter>
@@ -2270,11 +2417,11 @@
         <staff>1</staff>
         <beam number="1">continue</beam>
         <notations>
-          <slur type="stop" number="1"/>
-          <slur type="stop" number="2"/>
+          <slur type="stop" number="1" bezier-x="-10.296685" bezier-y="13.814557"/>
+          <slur type="stop" number="2" bezier-x="-10.296685" bezier-y="13.814557"/>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="69.08" default-y="10" dynamics="88.89">
         <pitch>
           <step>A</step>
           <octave>5</octave>
@@ -2286,10 +2433,13 @@
         <staff>1</staff>
         <beam number="1">continue</beam>
         <notations>
-          <slur type="start" placement="above" number="1"/>
+          <slur type="start" orientation="over" placement="above" bezier-x="9.47795" bezier-y="7.75444" number="1"/>
+          <technical>
+            <fingering default-x="6.5" default-y="16.24">5</fingering>
+            </technical>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="100.13" default-y="5" dynamics="88.89">
         <pitch>
           <step>G</step>
           <alter>1</alter>
@@ -2303,13 +2453,16 @@
         <staff>1</staff>
         <beam number="1">end</beam>
         <notations>
-          <slur type="stop" number="1"/>
+          <slur type="stop" number="1" bezier-x="-6.56455" bezier-y="10.337774"/>
+          <technical>
+            <fingering default-x="6.5" default-y="16.04">4</fingering>
+            </technical>
           </notations>
         </note>
       <backup>
         <duration>8</duration>
         </backup>
-      <note dynamics="88.89">
+      <note default-x="12.5" default-y="-156.35" dynamics="88.89">
         <pitch>
           <step>E</step>
           <octave>2</octave>
@@ -2322,11 +2475,11 @@
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-59.3"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="40.79" default-y="-121.35" dynamics="88.89">
         <pitch>
           <step>E</step>
           <octave>3</octave>
@@ -2339,11 +2492,11 @@
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-23.44"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="69.08" default-y="-156.35" dynamics="88.89">
         <pitch>
           <step>E</step>
           <octave>2</octave>
@@ -2356,11 +2509,11 @@
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-59.3"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="100.13" default-y="-121.35" dynamics="88.89">
         <pitch>
           <step>E</step>
           <octave>3</octave>
@@ -2373,19 +2526,19 @@
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-23.44"/>
             </articulations>
           </notations>
         </note>
       </measure>
-    <measure number="17">
+    <measure number="17" width="184.21">
       <direction placement="below">
         <direction-type>
-          <wedge type="crescendo" number="1"/>
+          <wedge type="crescendo" default-y="-70.4" spread="11.5" number="1"/>
           </direction-type>
         <staff>1</staff>
         </direction>
-      <note dynamics="88.89">
+      <note default-x="12.5" default-y="-5" dynamics="88.89">
         <pitch>
           <step>E</step>
           <octave>5</octave>
@@ -2398,10 +2551,13 @@
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
         <notations>
-          <slur type="start" placement="above" number="1"/>
+          <slur type="start" orientation="over" placement="above" bezier-x="27.569731" bezier-y="23.169691" number="1"/>
+          <technical>
+            <fingering default-x="6.5" default-y="16.04">1</fingering>
+            </technical>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="41.25" default-y="-10" dynamics="88.89">
         <pitch>
           <step>D</step>
           <alter>1</alter>
@@ -2415,8 +2571,13 @@
         <staff>1</staff>
         <beam number="1">continue</beam>
         <beam number="2">continue</beam>
+        <notations>
+          <technical>
+            <fingering default-x="6.5" default-y="21.05">3</fingering>
+            </technical>
+          </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="60.11" default-y="-15" dynamics="88.89">
         <pitch>
           <step>C</step>
           <alter>1</alter>
@@ -2430,7 +2591,7 @@
         <beam number="1">continue</beam>
         <beam number="2">continue</beam>
         </note>
-      <note dynamics="88.89">
+      <note default-x="78.97" default-y="-10" dynamics="88.89">
         <pitch>
           <step>D</step>
           <alter>1</alter>
@@ -2444,7 +2605,7 @@
         <beam number="1">end</beam>
         <beam number="2">end</beam>
         </note>
-      <note dynamics="88.89">
+      <note default-x="97.83" default-y="-5" dynamics="88.89">
         <pitch>
           <step>E</step>
           <octave>5</octave>
@@ -2456,8 +2617,13 @@
         <staff>1</staff>
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
+        <notations>
+          <technical>
+            <fingering default-x="6.5" default-y="16.04">4</fingering>
+            </technical>
+          </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="116.69" default-y="-10" dynamics="88.89">
         <pitch>
           <step>D</step>
           <alter>1</alter>
@@ -2471,7 +2637,7 @@
         <beam number="1">continue</beam>
         <beam number="2">continue</beam>
         </note>
-      <note dynamics="88.89">
+      <note default-x="135.55" default-y="-15" dynamics="88.89">
         <pitch>
           <step>C</step>
           <alter>1</alter>
@@ -2485,7 +2651,7 @@
         <beam number="1">continue</beam>
         <beam number="2">continue</beam>
         </note>
-      <note dynamics="88.89">
+      <note default-x="154.41" default-y="-10" dynamics="88.89">
         <pitch>
           <step>D</step>
           <alter>1</alter>
@@ -2508,7 +2674,7 @@
       <backup>
         <duration>8</duration>
         </backup>
-      <note dynamics="88.89">
+      <note default-x="12.5" default-y="-156.35" dynamics="88.89">
         <pitch>
           <step>E</step>
           <octave>2</octave>
@@ -2521,11 +2687,11 @@
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-59.3"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="60.11" default-y="-121.35" dynamics="88.89">
         <pitch>
           <step>E</step>
           <octave>3</octave>
@@ -2538,11 +2704,11 @@
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-23.44"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="97.83" default-y="-156.35" dynamics="88.89">
         <pitch>
           <step>E</step>
           <octave>2</octave>
@@ -2555,11 +2721,11 @@
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-59.3"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="135.55" default-y="-121.35" dynamics="88.89">
         <pitch>
           <step>E</step>
           <octave>3</octave>
@@ -2572,13 +2738,13 @@
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-23.44"/>
             </articulations>
           </notations>
         </note>
       </measure>
-    <measure number="18">
-      <note dynamics="88.89">
+    <measure number="18" width="127.46">
+      <note default-x="12.5" default-y="-5" dynamics="88.89">
         <pitch>
           <step>E</step>
           <octave>5</octave>
@@ -2590,13 +2756,16 @@
         <staff>1</staff>
         <beam number="1">begin</beam>
         <notations>
-          <slur type="stop" number="1"/>
+          <slur type="stop" number="1" bezier-x="-29.224374" bezier-y="21.044254"/>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="4.3"/>
             </articulations>
+          <technical>
+            <fingering default-x="6.5" default-y="21.19">4</fingering>
+            </technical>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="40.79" default-y="-30" dynamics="88.89">
         <pitch>
           <step>G</step>
           <alter>1</alter>
@@ -2611,11 +2780,14 @@
         <beam number="1">continue</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-16.56"/>
             </articulations>
+          <technical>
+            <fingering default-x="6.5" default-y="40.65">2</fingering>
+            </technical>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="69.08" default-y="-25" dynamics="88.89">
         <pitch>
           <step>A</step>
           <octave>4</octave>
@@ -2628,11 +2800,14 @@
         <beam number="1">continue</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-16.56"/>
             </articulations>
+          <technical>
+            <fingering default-x="6.5" default-y="35.85">1</fingering>
+            </technical>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="97.37" default-y="-10" dynamics="88.89">
         <pitch>
           <step>D</step>
           <octave>5</octave>
@@ -2640,20 +2815,23 @@
         <duration>2</duration>
         <voice>1</voice>
         <type>eighth</type>
-        <accidental>natural</accidental>
+        <accidental cautionary="yes" parentheses="no">natural</accidental>
         <stem>down</stem>
         <staff>1</staff>
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="3.44"/>
             </articulations>
+          <technical>
+            <fingering default-x="6.5" default-y="25.33">4</fingering>
+            </technical>
           </notations>
         </note>
       <backup>
         <duration>8</duration>
         </backup>
-      <note dynamics="88.89">
+      <note default-x="12.5" default-y="-156.35" dynamics="88.89">
         <pitch>
           <step>E</step>
           <octave>2</octave>
@@ -2666,11 +2844,11 @@
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-59.3"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="40.79" default-y="-126.35" dynamics="88.89">
         <pitch>
           <step>D</step>
           <octave>3</octave>
@@ -2683,11 +2861,11 @@
         <beam number="1">continue</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-33.44"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="69.08" default-y="-131.35" dynamics="88.89">
         <pitch>
           <step>C</step>
           <alter>1</alter>
@@ -2701,11 +2879,14 @@
         <beam number="1">continue</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-33.44"/>
             </articulations>
+          <technical>
+            <fingering default-x="6.5" default-y="-26.05">3</fingering>
+            </technical>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="97.37" default-y="-126.35" dynamics="88.89">
         <pitch>
           <step>D</step>
           <octave>3</octave>
@@ -2718,13 +2899,13 @@
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-33.44"/>
             </articulations>
           </notations>
         </note>
       </measure>
-    <measure number="19">
-      <note dynamics="88.89">
+    <measure number="19" width="136.89">
+      <note default-x="12.5" default-y="-15" dynamics="88.89">
         <pitch>
           <step>C</step>
           <alter>1</alter>
@@ -2738,10 +2919,13 @@
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
         <notations>
-          <slur type="start" placement="above" number="1"/>
+          <slur type="start" orientation="over" placement="above" bezier-x="5.153611" bezier-y="13.793128" number="1"/>
+          <technical>
+            <fingering default-x="6.5" default-y="26.05">3</fingering>
+            </technical>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="31.36" default-y="-10" dynamics="88.89">
         <pitch>
           <step>D</step>
           <octave>5</octave>
@@ -2754,7 +2938,7 @@
         <beam number="1">continue</beam>
         <beam number="2">end</beam>
         </note>
-      <note dynamics="88.89">
+      <note default-x="50.22" default-y="-5" dynamics="88.89">
         <pitch>
           <step>E</step>
           <octave>5</octave>
@@ -2766,13 +2950,13 @@
         <staff>1</staff>
         <beam number="1">end</beam>
         <notations>
-          <slur type="stop" number="1"/>
+          <slur type="stop" number="1" bezier-x="-13.818913" bezier-y="5.084065"/>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="4.3"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="78.51" default-y="-25" dynamics="88.89">
         <pitch>
           <step>A</step>
           <octave>4</octave>
@@ -2785,17 +2969,20 @@
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-33.44"/>
             </articulations>
+          <technical>
+            <fingering default-x="6.5" default-y="40.8">1</fingering>
+            </technical>
           </notations>
         </note>
       <direction placement="below">
         <direction-type>
-          <wedge type="diminuendo" number="1"/>
+          <wedge type="diminuendo" default-y="-83.45" number="1"/>
           </direction-type>
         <staff>1</staff>
         </direction>
-      <note dynamics="88.89">
+      <note default-x="106.8" default-y="-45" dynamics="88.89">
         <pitch>
           <step>D</step>
           <octave>4</octave>
@@ -2808,14 +2995,17 @@
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-54.3"/>
             </articulations>
+          <technical>
+            <fingering default-x="6.5" default-y="58.59">3</fingering>
+            </technical>
           </notations>
         </note>
       <backup>
         <duration>8</duration>
         </backup>
-      <note dynamics="88.89">
+      <note default-x="12.5" default-y="-121.35" dynamics="88.89">
         <pitch>
           <step>E</step>
           <octave>3</octave>
@@ -2826,7 +3016,7 @@
         <stem>down</stem>
         <staff>2</staff>
         </note>
-      <note dynamics="88.89">
+      <note default-x="78.51" default-y="-141.35" dynamics="88.89">
         <pitch>
           <step>A</step>
           <octave>2</octave>
@@ -2839,11 +3029,11 @@
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-44.3"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="106.8" default-y="-126.35" dynamics="88.89">
         <pitch>
           <step>D</step>
           <octave>3</octave>
@@ -2856,13 +3046,13 @@
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-33.44"/>
             </articulations>
           </notations>
         </note>
       </measure>
-    <measure number="20">
-      <note dynamics="88.89">
+    <measure number="20" width="123.68">
+      <note default-x="12.5" default-y="-50" dynamics="88.89">
         <pitch>
           <step>C</step>
           <alter>1</alter>
@@ -2876,10 +3066,13 @@
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
         <notations>
-          <slur type="start" placement="below" number="1"/>
+          <slur type="start" orientation="under" placement="below" bezier-x="12.571382" bezier-y="-7.411496" number="1"/>
+          <technical>
+            <fingering default-x="6.5" default-y="59.02">2</fingering>
+            </technical>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="32.29" default-y="-45" dynamics="88.89">
         <pitch>
           <step>D</step>
           <octave>4</octave>
@@ -2892,7 +3085,7 @@
         <beam number="1">continue</beam>
         <beam number="2">end</beam>
         </note>
-      <note dynamics="88.89">
+      <note default-x="51.15" default-y="-40" dynamics="88.89">
         <pitch>
           <step>E</step>
           <octave>4</octave>
@@ -2904,10 +3097,10 @@
         <staff>1</staff>
         <beam number="1">end</beam>
         <notations>
-          <slur type="stop" number="1"/>
+          <slur type="stop" number="1" bezier-x="-7.399983" bezier-y="-12.578162"/>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="79.45" default-y="-60" dynamics="88.89">
         <pitch>
           <step>A</step>
           <octave>3</octave>
@@ -2919,20 +3112,20 @@
         <staff>1</staff>
         <notations>
           <articulations>
-            <tenuto/>
+            <tenuto default-x="0.18" default-y="-69.3"/>
             </articulations>
           </notations>
         </note>
       <direction placement="below">
         <direction-type>
-          <wedge type="stop" number="1"/>
+          <wedge type="stop" spread="11.5" number="1"/>
           </direction-type>
         <staff>1</staff>
         </direction>
       <backup>
         <duration>8</duration>
         </backup>
-      <note dynamics="88.89">
+      <note default-x="12.5" default-y="-131.35" dynamics="88.89">
         <pitch>
           <step>C</step>
           <alter>1</alter>
@@ -2946,10 +3139,10 @@
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
         <notations>
-          <slur type="start" placement="above" number="1"/>
+          <slur type="start" orientation="over" placement="above" bezier-x="7.399983" bezier-y="12.578162" number="1"/>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="32.29" default-y="-126.35" dynamics="88.89">
         <pitch>
           <step>D</step>
           <octave>3</octave>
@@ -2962,7 +3155,7 @@
         <beam number="1">continue</beam>
         <beam number="2">end</beam>
         </note>
-      <note dynamics="88.89">
+      <note default-x="51.15" default-y="-121.35" dynamics="88.89">
         <pitch>
           <step>E</step>
           <octave>3</octave>
@@ -2974,10 +3167,10 @@
         <staff>2</staff>
         <beam number="1">end</beam>
         <notations>
-          <slur type="stop" number="1"/>
+          <slur type="stop" number="1" bezier-x="-12.571382" bezier-y="7.411496"/>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="79.45" default-y="-141.35" dynamics="88.89">
         <pitch>
           <step>A</step>
           <octave>2</octave>
@@ -2989,22 +3182,22 @@
         <staff>2</staff>
         <notations>
           <articulations>
-            <tenuto/>
+            <tenuto default-x="0.18" default-y="-44.3"/>
             </articulations>
           </notations>
         </note>
       </measure>
-    <measure number="21">
+    <measure number="21" width="155.46">
       <direction placement="below">
         <direction-type>
-          <dynamics>
+          <dynamics default-x="2.31" default-y="-68.05" relative-y="-20">
             <f/>
             </dynamics>
           </direction-type>
         <staff>1</staff>
         <sound dynamics="106.67"/>
         </direction>
-      <note dynamics="88.89">
+      <note default-x="12.5" default-y="10" dynamics="88.89">
         <pitch>
           <step>A</step>
           <octave>5</octave>
@@ -3015,7 +3208,7 @@
         <stem>down</stem>
         <staff>1</staff>
         </note>
-      <note dynamics="88.89">
+      <note default-x="69.08" default-y="5" dynamics="88.89">
         <pitch>
           <step>G</step>
           <octave>5</octave>
@@ -3028,10 +3221,10 @@
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
         <notations>
-          <slur type="start" placement="above" number="1"/>
+          <slur type="start" orientation="over" placement="above" bezier-x="17.131748" bezier-y="9.139411" number="1"/>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="87.94" default-y="0" dynamics="88.89">
         <pitch>
           <step>F</step>
           <alter>1</alter>
@@ -3045,7 +3238,7 @@
         <beam number="1">continue</beam>
         <beam number="2">continue</beam>
         </note>
-      <note dynamics="88.89">
+      <note default-x="106.8" default-y="-5" dynamics="88.89">
         <pitch>
           <step>E</step>
           <octave>5</octave>
@@ -3058,7 +3251,7 @@
         <beam number="1">continue</beam>
         <beam number="2">continue</beam>
         </note>
-      <note dynamics="88.89">
+      <note default-x="125.66" default-y="-10" dynamics="88.89">
         <pitch>
           <step>D</step>
           <octave>5</octave>
@@ -3071,13 +3264,13 @@
         <beam number="1">end</beam>
         <beam number="2">end</beam>
         <notations>
-          <slur type="stop" number="1"/>
+          <slur type="stop" number="1" bezier-x="-12.102037" bezier-y="15.184411"/>
           </notations>
         </note>
       <backup>
         <duration>8</duration>
         </backup>
-      <note dynamics="88.89">
+      <note default-x="12.5" default-y="-161.35" dynamics="88.89">
         <pitch>
           <step>D</step>
           <octave>2</octave>
@@ -3090,11 +3283,11 @@
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-64.3"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="40.79" default-y="-126.35" dynamics="88.89">
         <pitch>
           <step>D</step>
           <octave>3</octave>
@@ -3107,11 +3300,11 @@
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-33.44"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="69.08" default-y="-161.35" dynamics="88.89">
         <pitch>
           <step>D</step>
           <octave>2</octave>
@@ -3124,11 +3317,11 @@
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-64.3"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="106.8" default-y="-126.35" dynamics="88.89">
         <pitch>
           <step>D</step>
           <octave>3</octave>
@@ -3141,13 +3334,25 @@
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-33.44"/>
             </articulations>
           </notations>
         </note>
       </measure>
-    <measure number="22">
-      <note dynamics="88.89">
+    <measure number="22" width="230.23">
+      <print new-system="yes">
+        <system-layout>
+          <system-margins>
+            <left-margin>0</left-margin>
+            <right-margin>0</right-margin>
+            </system-margins>
+          <system-distance>201.32</system-distance>
+          </system-layout>
+        <staff-layout number="2">
+          <staff-distance>65</staff-distance>
+          </staff-layout>
+        </print>
+      <note default-x="89.07" default-y="10" dynamics="88.89">
         <pitch>
           <step>A</step>
           <octave>5</octave>
@@ -3158,7 +3363,7 @@
         <stem>down</stem>
         <staff>1</staff>
         </note>
-      <note dynamics="88.89">
+      <note default-x="144.75" default-y="5" dynamics="88.89">
         <pitch>
           <step>G</step>
           <octave>5</octave>
@@ -3171,10 +3376,10 @@
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
         <notations>
-          <slur type="start" placement="above" number="1"/>
+          <slur type="start" orientation="over" placement="above" bezier-x="16.919683" bezier-y="9.038766" number="1"/>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="163.32" default-y="0" dynamics="88.89">
         <pitch>
           <step>F</step>
           <alter>1</alter>
@@ -3188,7 +3393,7 @@
         <beam number="1">continue</beam>
         <beam number="2">continue</beam>
         </note>
-      <note dynamics="88.89">
+      <note default-x="181.88" default-y="-5" dynamics="88.89">
         <pitch>
           <step>E</step>
           <octave>5</octave>
@@ -3201,7 +3406,7 @@
         <beam number="1">continue</beam>
         <beam number="2">continue</beam>
         </note>
-      <note dynamics="88.89">
+      <note default-x="200.44" default-y="-10" dynamics="88.89">
         <pitch>
           <step>D</step>
           <octave>5</octave>
@@ -3214,13 +3419,13 @@
         <beam number="1">end</beam>
         <beam number="2">end</beam>
         <notations>
-          <slur type="stop" number="1"/>
+          <slur type="stop" number="1" bezier-x="-11.85137" bezier-y="15.083766"/>
           </notations>
         </note>
       <backup>
         <duration>8</duration>
         </backup>
-      <note dynamics="88.89">
+      <note default-x="89.07" default-y="-160" dynamics="88.89">
         <pitch>
           <step>D</step>
           <octave>2</octave>
@@ -3233,11 +3438,11 @@
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-64.3"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="116.91" default-y="-125" dynamics="88.89">
         <pitch>
           <step>D</step>
           <octave>3</octave>
@@ -3250,11 +3455,11 @@
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-33.44"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="144.75" default-y="-160" dynamics="88.89">
         <pitch>
           <step>D</step>
           <octave>2</octave>
@@ -3267,11 +3472,11 @@
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-64.3"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="181.88" default-y="-125" dynamics="88.89">
         <pitch>
           <step>D</step>
           <octave>3</octave>
@@ -3284,13 +3489,13 @@
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-33.44"/>
             </articulations>
           </notations>
         </note>
       </measure>
-    <measure number="23">
-      <note dynamics="88.89">
+    <measure number="23" width="135.11">
+      <note default-x="12.5" default-y="-35" dynamics="88.89">
         <pitch>
           <step>F</step>
           <alter>1</alter>
@@ -3304,10 +3509,10 @@
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
         <notations>
-          <slur type="start" placement="below" number="1"/>
+          <slur type="start" orientation="under" placement="below" bezier-x="9.79389" bezier-y="-9.375325" number="1"/>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="31.06" default-y="-30" dynamics="88.89">
         <pitch>
           <step>G</step>
           <octave>4</octave>
@@ -3320,7 +3525,7 @@
         <beam number="1">continue</beam>
         <beam number="2">end</beam>
         </note>
-      <note dynamics="88.89">
+      <note default-x="49.62" default-y="-25" dynamics="88.89">
         <pitch>
           <step>A</step>
           <octave>4</octave>
@@ -3332,13 +3537,13 @@
         <staff>1</staff>
         <beam number="1">end</beam>
         <notations>
-          <slur type="stop" number="1"/>
+          <slur type="stop" number="1" bezier-x="-8.870146" bezier-y="-10.253658"/>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-33.44"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="77.47" default-y="-30" dynamics="88.89">
         <pitch>
           <step>G</step>
           <octave>4</octave>
@@ -3351,11 +3556,11 @@
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-43.44"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="105.31" default-y="-35" dynamics="88.89">
         <pitch>
           <step>F</step>
           <alter>1</alter>
@@ -3369,14 +3574,14 @@
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-44.3"/>
             </articulations>
           </notations>
         </note>
       <backup>
         <duration>8</duration>
         </backup>
-      <note dynamics="88.89">
+      <note default-x="12.5" default-y="-115" dynamics="88.89">
         <pitch>
           <step>F</step>
           <alter>1</alter>
@@ -3390,10 +3595,10 @@
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
         <notations>
-          <slur type="start" placement="above" number="1"/>
+          <slur type="start" orientation="over" placement="above" bezier-x="5.766296" bezier-y="13.003767" number="1"/>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="31.06" default-y="-110" dynamics="88.89">
         <pitch>
           <step>G</step>
           <octave>3</octave>
@@ -3406,7 +3611,7 @@
         <beam number="1">continue</beam>
         <beam number="2">end</beam>
         </note>
-      <note dynamics="88.89">
+      <note default-x="49.62" default-y="-105" dynamics="88.89">
         <pitch>
           <step>A</step>
           <octave>3</octave>
@@ -3418,13 +3623,13 @@
         <staff>2</staff>
         <beam number="1">end</beam>
         <notations>
-          <slur type="stop" number="1"/>
+          <slur type="stop" number="1" bezier-x="-12.897739" bezier-y="5.999705"/>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="9.3"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="77.47" default-y="-110" dynamics="88.89">
         <pitch>
           <step>G</step>
           <octave>3</octave>
@@ -3437,11 +3642,11 @@
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="4.3"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="105.31" default-y="-115" dynamics="88.89">
         <pitch>
           <step>F</step>
           <alter>1</alter>
@@ -3455,13 +3660,13 @@
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="3.44"/>
             </articulations>
           </notations>
         </note>
       </measure>
-    <measure number="24">
-      <note dynamics="88.89">
+    <measure number="24" width="125.83">
+      <note default-x="12.5" default-y="-40" dynamics="88.89">
         <pitch>
           <step>E</step>
           <octave>4</octave>
@@ -3474,11 +3679,11 @@
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-49.3"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="40.34" default-y="-25" dynamics="88.89">
         <pitch>
           <step>A</step>
           <octave>4</octave>
@@ -3491,11 +3696,11 @@
         <beam number="1">continue</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-33.44"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="68.19" default-y="-35" dynamics="88.89">
         <pitch>
           <step>F</step>
           <alter>1</alter>
@@ -3509,11 +3714,11 @@
         <beam number="1">continue</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-44.3"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="96.03" default-y="-45" dynamics="88.89">
         <pitch>
           <step>D</step>
           <octave>4</octave>
@@ -3526,14 +3731,14 @@
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-54.3"/>
             </articulations>
           </notations>
         </note>
       <backup>
         <duration>8</duration>
         </backup>
-      <note dynamics="88.89">
+      <note default-x="12.5" default-y="-120" dynamics="88.89">
         <pitch>
           <step>E</step>
           <octave>3</octave>
@@ -3546,11 +3751,11 @@
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-6.56"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="40.34" default-y="-105" dynamics="88.89">
         <pitch>
           <step>A</step>
           <octave>3</octave>
@@ -3563,11 +3768,11 @@
         <beam number="1">continue</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="9.3"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="68.19" default-y="-115" dynamics="88.89">
         <pitch>
           <step>F</step>
           <alter>1</alter>
@@ -3581,11 +3786,11 @@
         <beam number="1">continue</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="3.44"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="96.03" default-y="-125" dynamics="88.89">
         <pitch>
           <step>D</step>
           <octave>3</octave>
@@ -3598,13 +3803,13 @@
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-6.56"/>
             </articulations>
           </notations>
         </note>
       </measure>
-    <measure number="25">
-      <note dynamics="88.89">
+    <measure number="25" width="153.67">
+      <note default-x="12.5" default-y="10" dynamics="88.89">
         <pitch>
           <step>A</step>
           <octave>5</octave>
@@ -3615,7 +3820,7 @@
         <stem>down</stem>
         <staff>1</staff>
         </note>
-      <note dynamics="88.89">
+      <note default-x="68.19" default-y="5" dynamics="88.89">
         <pitch>
           <step>G</step>
           <octave>5</octave>
@@ -3628,10 +3833,10 @@
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
         <notations>
-          <slur type="start" placement="above" number="1"/>
+          <slur type="start" orientation="over" placement="above" bezier-x="16.919683" bezier-y="9.038766" number="1"/>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="86.75" default-y="0" dynamics="88.89">
         <pitch>
           <step>F</step>
           <alter>1</alter>
@@ -3645,7 +3850,7 @@
         <beam number="1">continue</beam>
         <beam number="2">continue</beam>
         </note>
-      <note dynamics="88.89">
+      <note default-x="105.31" default-y="-5" dynamics="88.89">
         <pitch>
           <step>E</step>
           <octave>5</octave>
@@ -3658,7 +3863,7 @@
         <beam number="1">continue</beam>
         <beam number="2">continue</beam>
         </note>
-      <note dynamics="88.89">
+      <note default-x="123.87" default-y="-10" dynamics="88.89">
         <pitch>
           <step>D</step>
           <octave>5</octave>
@@ -3671,13 +3876,13 @@
         <beam number="1">end</beam>
         <beam number="2">end</beam>
         <notations>
-          <slur type="stop" number="1"/>
+          <slur type="stop" number="1" bezier-x="-11.85137" bezier-y="15.083766"/>
           </notations>
         </note>
       <backup>
         <duration>8</duration>
         </backup>
-      <note dynamics="88.89">
+      <note default-x="12.5" default-y="-160" dynamics="88.89">
         <pitch>
           <step>D</step>
           <octave>2</octave>
@@ -3690,11 +3895,11 @@
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-64.3"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="40.34" default-y="-125" dynamics="88.89">
         <pitch>
           <step>D</step>
           <octave>3</octave>
@@ -3707,11 +3912,11 @@
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-33.44"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="68.19" default-y="-160" dynamics="88.89">
         <pitch>
           <step>D</step>
           <octave>2</octave>
@@ -3724,11 +3929,11 @@
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-64.3"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="105.31" default-y="-125" dynamics="88.89">
         <pitch>
           <step>D</step>
           <octave>3</octave>
@@ -3741,13 +3946,13 @@
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-33.44"/>
             </articulations>
           </notations>
         </note>
       </measure>
-    <measure number="26">
-      <note dynamics="88.89">
+    <measure number="26" width="153.67">
+      <note default-x="12.5" default-y="10" dynamics="88.89">
         <pitch>
           <step>A</step>
           <octave>5</octave>
@@ -3758,7 +3963,7 @@
         <stem>down</stem>
         <staff>1</staff>
         </note>
-      <note dynamics="88.89">
+      <note default-x="68.19" default-y="5" dynamics="88.89">
         <pitch>
           <step>G</step>
           <octave>5</octave>
@@ -3771,10 +3976,10 @@
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
         <notations>
-          <slur type="start" placement="above" number="1"/>
+          <slur type="start" orientation="over" placement="above" bezier-x="16.919683" bezier-y="9.038766" number="1"/>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="86.75" default-y="0" dynamics="88.89">
         <pitch>
           <step>F</step>
           <alter>1</alter>
@@ -3788,7 +3993,7 @@
         <beam number="1">continue</beam>
         <beam number="2">continue</beam>
         </note>
-      <note dynamics="88.89">
+      <note default-x="105.31" default-y="-5" dynamics="88.89">
         <pitch>
           <step>E</step>
           <octave>5</octave>
@@ -3801,7 +4006,7 @@
         <beam number="1">continue</beam>
         <beam number="2">continue</beam>
         </note>
-      <note dynamics="88.89">
+      <note default-x="123.87" default-y="-10" dynamics="88.89">
         <pitch>
           <step>D</step>
           <octave>5</octave>
@@ -3814,13 +4019,13 @@
         <beam number="1">end</beam>
         <beam number="2">end</beam>
         <notations>
-          <slur type="stop" number="1"/>
+          <slur type="stop" number="1" bezier-x="-11.85137" bezier-y="15.083766"/>
           </notations>
         </note>
       <backup>
         <duration>8</duration>
         </backup>
-      <note dynamics="88.89">
+      <note default-x="12.5" default-y="-160" dynamics="88.89">
         <pitch>
           <step>D</step>
           <octave>2</octave>
@@ -3833,11 +4038,11 @@
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-64.3"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="40.34" default-y="-125" dynamics="88.89">
         <pitch>
           <step>D</step>
           <octave>3</octave>
@@ -3850,11 +4055,11 @@
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-33.44"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="68.19" default-y="-160" dynamics="88.89">
         <pitch>
           <step>D</step>
           <octave>2</octave>
@@ -3867,11 +4072,11 @@
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-64.3"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="105.31" default-y="-125" dynamics="88.89">
         <pitch>
           <step>D</step>
           <octave>3</octave>
@@ -3884,13 +4089,13 @@
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-33.44"/>
             </articulations>
           </notations>
         </note>
       </measure>
-    <measure number="27">
-      <note dynamics="88.89">
+    <measure number="27" width="135.11">
+      <note default-x="12.5" default-y="-35" dynamics="88.89">
         <pitch>
           <step>F</step>
           <alter>1</alter>
@@ -3904,10 +4109,10 @@
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
         <notations>
-          <slur type="start" placement="below" number="1"/>
+          <slur type="start" orientation="under" placement="below" bezier-x="9.79389" bezier-y="-9.375325" number="1"/>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="31.06" default-y="-30" dynamics="88.89">
         <pitch>
           <step>G</step>
           <octave>4</octave>
@@ -3920,7 +4125,7 @@
         <beam number="1">continue</beam>
         <beam number="2">end</beam>
         </note>
-      <note dynamics="88.89">
+      <note default-x="49.62" default-y="-25" dynamics="88.89">
         <pitch>
           <step>A</step>
           <octave>4</octave>
@@ -3932,13 +4137,13 @@
         <staff>1</staff>
         <beam number="1">end</beam>
         <notations>
-          <slur type="stop" number="1"/>
+          <slur type="stop" number="1" bezier-x="-8.870146" bezier-y="-10.253658"/>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-33.44"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="77.47" default-y="-30" dynamics="88.89">
         <pitch>
           <step>G</step>
           <octave>4</octave>
@@ -3951,11 +4156,11 @@
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-43.44"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="105.31" default-y="-35" dynamics="88.89">
         <pitch>
           <step>F</step>
           <alter>1</alter>
@@ -3969,14 +4174,14 @@
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-44.3"/>
             </articulations>
           </notations>
         </note>
       <backup>
         <duration>8</duration>
         </backup>
-      <note dynamics="88.89">
+      <note default-x="12.5" default-y="-115" dynamics="88.89">
         <pitch>
           <step>F</step>
           <alter>1</alter>
@@ -3990,10 +4195,10 @@
         <beam number="1">begin</beam>
         <beam number="2">begin</beam>
         <notations>
-          <slur type="start" placement="above" number="1"/>
+          <slur type="start" orientation="over" placement="above" bezier-x="5.766296" bezier-y="13.003767" number="1"/>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="31.06" default-y="-110" dynamics="88.89">
         <pitch>
           <step>G</step>
           <octave>3</octave>
@@ -4006,7 +4211,7 @@
         <beam number="1">continue</beam>
         <beam number="2">end</beam>
         </note>
-      <note dynamics="88.89">
+      <note default-x="49.62" default-y="-105" dynamics="88.89">
         <pitch>
           <step>A</step>
           <octave>3</octave>
@@ -4018,13 +4223,13 @@
         <staff>2</staff>
         <beam number="1">end</beam>
         <notations>
-          <slur type="stop" number="1"/>
+          <slur type="stop" number="1" bezier-x="-12.897739" bezier-y="5.999705"/>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="9.3"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="77.47" default-y="-110" dynamics="88.89">
         <pitch>
           <step>G</step>
           <octave>3</octave>
@@ -4037,11 +4242,11 @@
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="4.3"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="105.31" default-y="-115" dynamics="88.89">
         <pitch>
           <step>F</step>
           <alter>1</alter>
@@ -4055,13 +4260,13 @@
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="3.44"/>
             </articulations>
           </notations>
         </note>
       </measure>
-    <measure number="28">
-      <note dynamics="88.89">
+    <measure number="28" width="128.81">
+      <note default-x="12.5" default-y="-40" dynamics="88.89">
         <pitch>
           <step>E</step>
           <octave>4</octave>
@@ -4074,11 +4279,11 @@
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-49.3"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="40.34" default-y="-25" dynamics="88.89">
         <pitch>
           <step>A</step>
           <octave>4</octave>
@@ -4091,11 +4296,11 @@
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-33.44"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="68.19" default-y="-45" dynamics="88.89">
         <pitch>
           <step>D</step>
           <octave>4</octave>
@@ -4107,14 +4312,14 @@
         <staff>1</staff>
         <notations>
           <articulations>
-            <tenuto/>
+            <tenuto default-x="0.18" default-y="-54.3"/>
             </articulations>
           </notations>
         </note>
       <backup>
         <duration>8</duration>
         </backup>
-      <note dynamics="88.89">
+      <note default-x="12.5" default-y="-120" dynamics="88.89">
         <pitch>
           <step>E</step>
           <octave>3</octave>
@@ -4127,11 +4332,11 @@
         <beam number="1">begin</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="-6.56"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="40.34" default-y="-105" dynamics="88.89">
         <pitch>
           <step>A</step>
           <octave>3</octave>
@@ -4144,11 +4349,11 @@
         <beam number="1">end</beam>
         <notations>
           <articulations>
-            <staccato/>
+            <staccato default-x="4.93" default-y="9.3"/>
             </articulations>
           </notations>
         </note>
-      <note dynamics="88.89">
+      <note default-x="68.19" default-y="-125" dynamics="88.89">
         <pitch>
           <step>D</step>
           <octave>3</octave>
@@ -4160,7 +4365,7 @@
         <staff>2</staff>
         <notations>
           <articulations>
-            <tenuto/>
+            <tenuto default-x="0.18" default-y="-5.92"/>
             </articulations>
           </notations>
         </note>
